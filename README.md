@@ -7,11 +7,12 @@
   <img alt="Test F1" src="https://img.shields.io/badge/Test%20F1-98.34%25-0F766E?style=flat-square" />
   <img alt="PR-AUC" src="https://img.shields.io/badge/PR--AUC-0.9991-0F766E?style=flat-square" />
   <img alt="High Precision" src="https://img.shields.io/badge/High--Prec%20Mode-99.7%25-115E59?style=flat-square" />
+  <a href="https://waseem-email-spam-classifier-bat8h2jz5rnk296ok9uxjj.streamlit.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" /></a>
 </p>
 
 An end-to-end, leak-free **Email Spam Classifier** trained on **5,916 unique real emails** from the Apache SpamAssassin Public Corpus. Benchmarks **15 NLP pipelines** (5 classifiers × 3 feature representations) and ships as an interactive **Streamlit web app** with **exact word- and character n-gram-level explainability**.
 
-> **Live Demo:** *(After deploying on Streamlit Community Cloud, replace this with your `https://your-app.streamlit.app` link.)*
+> **🚀 Live Demo:** [https://waseem-email-spam-classifier-bat8h2jz5rnk296ok9uxjj.streamlit.app](https://waseem-email-spam-classifier-bat8h2jz5rnk296ok9uxjj.streamlit.app)
 
 ![Email Spam Classifier Benchmark](artifacts/plots/model_comparison.png)
 
@@ -152,7 +153,7 @@ email-spam-classifier/
 ## Quickstart (Run Locally)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/email-spam-classifier.git
+git clone https://github.com/Waseemraza56/email-spam-classifier.git
 cd email-spam-classifier
 pip install -r requirements.txt
 streamlit run app.py
@@ -188,7 +189,8 @@ python -m src.train   # Runs 15-pipeline CV benchmark & saves artifacts (~8 min)
 
 ---
 
-## Credits
+## Author & Credits
 
-- Dataset: [Apache SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/) (used for research and educational benchmarking).
-- Libraries: `scikit-learn`, `pandas`, `numpy`, `scipy`, `joblib`, `matplotlib`, and `streamlit`.
+- **Author:** [Waseem Raza](https://github.com/Waseemraza56)
+- **Dataset:** [Apache SpamAssassin Public Corpus](https://spamassassin.apache.org/old/publiccorpus/) (used for research and educational benchmarking).
+- **Libraries:** `scikit-learn`, `pandas`, `numpy`, `scipy`, `joblib`, `matplotlib`, and `streamlit`.
