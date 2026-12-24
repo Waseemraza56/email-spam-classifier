@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment / secrets (safety net)
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Datasets (reproducible via `python -m src.data`)
+data/raw/
+data/processed/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
